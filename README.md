@@ -1,4 +1,4 @@
-# [Flappy Bird](https://ghosthszz.github.io/Flap-Bird/)
+# [Flappy Bird](https://Gustavo960.github.io/Flap-Bird/)
 
 - Demo: https://ghosthszz.github.io/Flap-Bird/
 
