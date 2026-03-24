@@ -19,7 +19,7 @@ Este projeto é uma implementação do famoso jogo Flappy Bird utilizando apenas
 
 # 🔗 Jogue Agora
 
-Você pode testar o jogo diretamente no seu navegador clicando [aqui](https://ghosthszz.github.io/Flap-Bird/).
+Você pode testar o jogo diretamente no seu navegador clicando [aqui](https://Gustavo960.github.io/Flap-Bird/).
 
 🖼️ Imagens
 Aqui estão algumas imagens do jogo em ação:
@@ -32,7 +32,7 @@ Aqui estão algumas imagens do jogo em ação:
 
 ### 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/flappy-bird.git.
+   git clone https://github.com/Gustavo960/Flap-Bird
 
 2. Abra o arquivo index.html no seu navegador.
 
